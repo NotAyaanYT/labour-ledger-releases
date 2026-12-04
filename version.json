@@ -1,1 +1,10 @@
-
+{
+  "versionName": "1.0.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/NotAyaanYT/labour-ledger-releases/releases/download/v1.0.7/LabourLedger-v1.0.7-firebase.apk",
+  "releasePageUrl": "https://github.com/NotAyaanYT/labour-ledger-releases/releases/tag/v1.0.7",
+  "sha256": "27693B66C01E34E70F0BE950D59F0DC190A5078C17F1525B634BE88ED52F56E0",
+  "sizeBytes": 66627780,
+  "notes": "Update checks now use the live LabourLedgers download site. Includes attendance and transaction improvements.",
+  "updatedAt": "2026-12-04"
+}

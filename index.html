@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0A2540" />
+  <title>LabourLedger — Download for Android</title>
+  <meta name="description" content="Download the latest LabourLedger Android APK, with install instructions and version details." />
+  <style>
+    :root {
+      --navy: #0A2540;
+      --blue: #2F80ED;
+      --tint: #E8F2FE;
+      --bg: #F4F7FB;
+      --ink: #102A43;
+      --muted: #627D98;
+      --border: #DDE7F1;
+      --success: #168A63;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #F7FAFE 0%, var(--bg) 100%);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 60px; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; }
+    .logo {
+      width: 50px; height: 50px; border-radius: 15px;
+      background: var(--navy); color: white;
+      display: grid; place-items: center; font-weight: 800; font-size: 22px;
+    }
+    h1 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 8px; line-height: 1.1; }
+    h2 { font-size: 22px; margin: 34px 0 12px; }
+    p { margin: 0 0 12px; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 680px; }
+    .card {
+      background: white; border: 1px solid var(--border); border-radius: 20px;
+      padding: 24px; box-shadow: 0 12px 30px rgba(10,37,64,.07);
+    }
+    .hero { display: grid; grid-template-columns: 1fr 230px; gap: 24px; align-items: center; }
+    @media (max-width: 720px) { .hero { grid-template-columns: 1fr; } }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 54px; padding: 0 24px; border-radius: 14px;
+      background: var(--navy); color: white; text-decoration: none;
+      font-weight: 800; font-size: 17px; border: 0; cursor: pointer;
+    }
+    .button:hover { background: #16395C; }
+    .button.secondary { background: white; color: var(--navy); border: 1px solid var(--border); }
+    .pill {
+      display: inline-block; background: var(--tint); color: var(--navy);
+      border-radius: 999px; padding: 5px 12px; font-weight: 700; font-size: 13px;
+    }
+    .meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 18px; }
+    .meta div { background: #F8FAFD; border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+    .meta span { display: block; color: var(--muted); font-size: 12px; }
+    .meta strong { font-size: 14px; word-break: break-all; }
+    .qr {
+      background: white; border: 1px solid var(--border); border-radius: 16px;
+      padding: 12px; text-align: center; min-height: 220px;
+      display: grid; place-items: center;
+    }
+    .qr img, .qr canvas { max-width: 190px; height: auto; }
+    ol { padding-left: 22px; }
+    li { margin-bottom: 10px; }
+    .note { border-left: 4px solid var(--blue); background: var(--tint); padding: 14px 16px; border-radius: 12px; }
+    .warn { border-left-color: #B7791F; background: #FFF5E1; }
+    code { background: #F1F5F9; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+    footer { margin-top: 36px; color: var(--muted); font-size: 13px; text-align: center; }
+    #hash { font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">LL</div>
+      <div>
+        <strong>LabourLedger</strong>
+        <div style="color:var(--muted); font-size:13px;">Attendance · wages · payments</div>
+      </div>
+    </header>
+
+    <section class="card hero">
+      <div>
+        <span class="pill" id="versionPill">Android APK · v1.0.7</span>
+        <h1 style="margin-top:14px;">Install LabourLedger</h1>
+        <p class="lead">
+          One link for your team. Download the latest Android app, then open the
+          file and confirm installation when Android asks.
+        </p>
+        <p style="margin-bottom:18px;">
+          <a class="button" id="downloadButton"
+             href="https://github.com/NotAyaanYT/labour-ledger-releases/releases/download/v1.0.7/LabourLedger-v1.0.7-firebase.apk">
+            ⬇ Download latest APK
+          </a>
+        </p>
+        <p style="color:var(--muted); font-size:14px; margin:0;">
+          New here? Install once from this page. Updates can also be opened from
+          <strong>Settings → App update</strong> inside the app.
+        </p>
+
+        <div class="meta">
+          <div><span>Version</span><strong id="versionText">v1.0.7 (code 8)</strong></div>
+          <div><span>APK size</span><strong id="sizeText">Updating…</strong></div>
+          <div><span>Updated</span><strong id="updatedText">—</strong></div>
+        </div>
+        <p style="margin-top:12px;"><span id="hash" title="SHA-256 checksum">SHA-256: 27693B66C01E34E70F0BE950D59F0DC190A5078C17F1525B634BE88ED52F56E0</span></p>
+        <p id="notes" style="color:var(--muted); font-size:14px;"></p>
+      </div>
+      <div>
+        <div class="qr" id="qr" aria-label="QR code for this download page">QR<br />loading…</div>
+        <p style="text-align:center; color:var(--muted); font-size:12px; margin-top:8px;">
+          Scan to open this page on a phone
+        </p>
+      </div>
+    </section>
+
+    <h2>How to install</h2>
+    <section class="card">
+      <ol>
+        <li>Open this page on the Android phone and tap <strong>Download latest APK</strong>.</li>
+        <li>Open the downloaded file from the notification or your Files app.</li>
+        <li>If Android asks, allow install from the browser/Files app you used. This is called <strong>Install unknown apps</strong>.</li>
+        <li>Tap <strong>Install</strong>. If you see the old version, it updates over the top — your app data stays.</li>
+      </ol>
+      <div class="note warn">
+        Play Protect may warn because the APK is not from Google Play. Only install
+        from this link. You can compare the SHA-256 above if you want to verify the file.
+      </div>
+    </section>
+
+    <h2>Updating later</h2>
+    <section class="card">
+      <p>
+        Open LabourLedger → <strong>Settings</strong> → <strong>App update</strong>.
+        If a newer version is posted here, a <strong>Download</strong> button appears.
+        Android will still ask you to confirm the install — apps cannot silently
+        replace other apps on a normal phone.
+      </p>
+      <p style="margin:0; color:var(--muted); font-size:14px;">
+        Release notes are kept in <code>version.json</code> on this site, so the app
+        and this page stay in sync.
+      </p>
+    </section>
+
+    <footer>
+      LabourLedger is distributed directly by its owner. No Play Console account or
+      registration fee is used.
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script>
+    function formatBytes(bytes) {
+      if (!bytes || !isFinite(bytes)) return '—';
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+    }
+
+    fetch('./version.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function (data) {
+        var version = 'v' + data.versionName + ' (code ' + data.versionCode + ')';
+        document.getElementById('versionPill').textContent = 'Android APK · v' + data.versionName;
+        document.getElementById('versionText').textContent = version;
+        document.getElementById('downloadButton').href = data.apkUrl;
+        document.getElementById('sizeText').textContent = formatBytes(data.sizeBytes);
+        document.getElementById('updatedText').textContent = data.updatedAt || '—';
+        document.getElementById('hash').textContent = 'SHA-256: ' + (data.sha256 || 'not published');
+        document.getElementById('notes').textContent = data.notes || '';
+      })
+      .catch(function () {
+        document.getElementById('sizeText').textContent = '65.3 MB';
+      });
+
+    window.addEventListener('load', function () {
+      if (typeof QRCode !== 'undefined') {
+        try {
+          new QRCode(document.getElementById('qr'), {
+            text: window.location.origin + window.location.pathname,
+            width: 180,
+            height: 180,
+            colorDark: '#0A2540',
+            colorLight: '#FFFFFF',
+            correctLevel: QRCode.CorrectLevel.M
+          });
+        } catch (e) {
+          document.getElementById('qr').textContent = 'QR unavailable';
+        }
+      }
+    });
+  </script>
+</body>
+</html>
